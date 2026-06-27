@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    container_name: shyra-dev
+    ports:
+      - "3001:3000"
