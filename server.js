@@ -82,7 +82,7 @@ footer{
 
 <p><strong>Nama :</strong> Naishyra Mazheela</p>
 <p><strong>Program Studi :</strong> Sistem Informasi</p>
-<p><strong>Universitas :</strong> (Isi nama universitasmu)</p>
+<p><strong>Universitas :</strong> (STMIK Tazkia)</p>
 
 </div>
 
